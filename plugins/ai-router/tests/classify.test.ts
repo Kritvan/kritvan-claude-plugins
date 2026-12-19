@@ -15,7 +15,7 @@ const each = (tier: string, prompts: readonly string[]) => {
   }
 }
 
-describe('company examples', () => {
+describe('documented examples', () => {
   each('simple', [
     'What is a closure?',
     'what does git rebase do?',

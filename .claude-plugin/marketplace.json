@@ -7,7 +7,7 @@
     {
       "name": "ai-router",
       "source": "./plugins/ai-router",
-      "description": "Picks the smallest permitted Claude model and effort for each task, and shows why.",
+      "description": "Picks the smallest suitable Claude model and effort for each task, and shows why.",
       "category": "productivity"
     }
   ]

@@ -3,6 +3,8 @@ import type { On, TurnStepInput } from 'claude-code'
 
 type Sent = { model: string; effort: unknown }
 
+const LIMITS = 'ai-router permits only Haiku, Sonnet and Opus.'
+
 const USAGE = {
   input_tokens: 10,
   output_tokens: 20,
@@ -205,7 +207,7 @@ describe('routing a request', () => {
   })
 })
 
-describe('company restrictions', () => {
+describe('model and effort limits', () => {
   test('a Fable session at max effort is routed to Sonnet medium', async ($, on) => {
     const { sent } = engine(on, { model: 'claude-fable-5-2' })
     await ask($, 'Add a CRUD page for tags', { model: 'claude-fable-5-2', effort: 'max' })
@@ -253,7 +255,7 @@ describe('company restrictions', () => {
         estimated_cache_write_usd: 0,
         pricing: 'catalog',
       })
-    expect((await to('claude-fable-5-2')).permissionDecision).toBe('deny')
+    expect(await to('claude-fable-5-2')).toMatchObject({ permissionDecision: 'deny', permissionDecisionReason: LIMITS })
     expect((await to('claude-opus-5-5')).permissionDecision).toBeUndefined()
   })
 })
@@ -346,8 +348,8 @@ describe('/route', () => {
 
   test('a refused override changes nothing', async ($, on) => {
     const { sent } = engine(on)
-    expect(await route($, 'fable high')).toContain('Only Haiku, Sonnet and Opus')
-    expect(await route($, 'opus max')).toContain('prohibited')
+    expect(await route($, 'fable high')).toContain(LIMITS)
+    expect(await route($, 'opus max')).toContain('ai-router does not use max effort.')
     await ask($, 'Add a CRUD page for tags')
     expect(sent).toEqual([{ model: 'claude-sonnet-5-5', effort: 'medium' }])
   })
@@ -478,7 +480,7 @@ describe('restriction gaps', () => {
     engine(on, { model: 'claude-fable-5-2' })
     on('session.compact', () => ({ messages: [] }))
     const result = await $.session.compact({ trigger: 'manual', messages: [] } as Parameters<Engine['session']['compact']>[0])
-    expect(result.skip).toContain('/model sonnet')
+    expect(result.skip).toBe(`${LIMITS} Run /model sonnet, then /compact.`)
   })
 })
 
@@ -604,7 +606,9 @@ describe('Fable wherever a hook can reach', () => {
   test('a session that starts on it is told what to do', async ($, on) => {
     const { toasts } = engine(on, { model: 'claude-fable-5-2' })
     await $.session.start({ cwd: '/x', surface: 'terminal', isInteractive: true })
-    expect(toasts.join()).toContain('/model sonnet')
+    expect(toasts).toEqual([
+      `${LIMITS} This session uses another model, so its requests go to a permitted one. Run /model sonnet to switch.`,
+    ])
   })
 
   test('a permitted session starts without a warning', async ($, on) => {

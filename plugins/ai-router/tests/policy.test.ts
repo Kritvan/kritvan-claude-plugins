@@ -11,7 +11,7 @@ import {
 } from '../hooks/policy'
 
 describe('tiers', () => {
-  test('match the company table', () => {
+  test('match the documented table', () => {
     expect(TIERS.simple.route).toEqual({ model: 'haiku', effort: 'low' })
     expect(TIERS.normal.route).toEqual({ model: 'sonnet', effort: 'medium' })
     expect(TIERS.debug.route).toEqual({ model: 'sonnet', effort: 'high' })
@@ -99,7 +99,7 @@ describe('/route arguments', () => {
     })
   })
 
-  test('company restrictions apply to manual overrides', () => {
+  test('the model and effort limits apply to manual overrides', () => {
     for (const args of ['fable', 'fable high', 'claude-fable-5-2', 'opus max', 'gpt high']) {
       expect(parseOverride(args).kind, args).toBe('error')
     }

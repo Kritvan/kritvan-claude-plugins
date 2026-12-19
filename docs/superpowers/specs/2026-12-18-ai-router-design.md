@@ -1,23 +1,23 @@
 # kritvan-marketplace and ai-router: design
 
-Status: approved 2026-12-18, updated 2026-12-19 for 0.1.3. Target: Claude Code v2.1.352.
+Status: implemented. Written 2026-12-18, updated 2026-12-19 for 0.1.4. Target: Claude Code v2.1.352.
 
 ## Intent
 
-Pick the smallest Claude model and effort that can do each task well, so the
-team spends fewer tokens without losing quality. The repository is a plugin
-marketplace that will hold more independent plugins later.
+Pick the smallest Claude model and effort that can do each task well, to spend
+fewer tokens without losing quality. The repository is a plugin marketplace that
+can hold more independent plugins later.
 
 ## Goals
 
-- Route every prompt to one of the five company tiers before its first request.
+- Route every prompt to one of five tiers before its first request.
 - Keep one route for the whole task. Change it mid-task only to escalate.
 - Show the model, effort and reason. Log why each automatic escalation happened.
 - Add no model calls, API keys or external services.
 
 ## Non-goals
 
-- Enforcing policy against someone who disables the plugin. That needs managed settings.
+- Enforcing the limits when the plugin is disabled. That needs managed settings.
 - Changing permission rules, settings files or tool results.
 
 ## Approaches considered
@@ -156,7 +156,7 @@ Prompt text and tool output are read in memory and never stored or logged.
 - A mod cannot see the model that an agent's own file names.
 - Tokens of interrupted requests, the advisor and Claude Code's side requests are not
   reported to mods. The cost line uses Claude Code's own estimate.
-- A real ban on Fable and `max` needs managed settings: `availableModels`,
+- Enforcing the limits on Fable and `max` needs managed settings: `availableModels`,
   `enforceAvailableModels` and `maxEffortLevel`. See the plugin's README.
 
 ## Accuracy

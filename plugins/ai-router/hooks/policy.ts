@@ -1,4 +1,4 @@
-/** Company policy: which models and efforts exist, and how far a route may go. */
+/** The routes: which models and efforts are used, and how far a route may go. */
 
 import type { Effort, Model, Route, Tier } from '../types'
 
@@ -39,7 +39,7 @@ export const modelFor = (model: Model, sessionId: string): string =>
 export const clampModel = (id: string): string =>
   familyOf(id) ? id : withContextOf(/fable/i.test(id) ? 'opus' : 'sonnet', id)
 
-/** Caps an effort nobody pinned: `xhigh` needs a manual reason, `max` is banned. */
+/** Caps an effort nobody pinned: `xhigh` needs a manual reason, `max` is never used. */
 export const clampEffort = (effort: string | number | undefined): Effort | undefined => {
   if (effort === undefined) return undefined
   if (effort === 'low' || effort === 'medium' || effort === 'high') return effort
@@ -62,6 +62,8 @@ export type Override =
   | { kind: 'pin'; route: Route }
   | { kind: 'error'; message: string }
 
+export const PERMITTED = 'ai-router permits only Haiku, Sonnet and Opus.'
+
 const USAGE = 'Use /route, /route auto, or /route <haiku|sonnet|opus> [low|medium|high|xhigh <reason>].'
 const refuse = (why: string): Override => ({ kind: 'error', message: `${why} ${USAGE}` })
 
@@ -71,8 +73,8 @@ export const parseOverride = (args: string): Override => {
   if (first === 'status' || first === 'auto') return { kind: first }
 
   const model = MODELS.find(one => one === first)
-  if (!model) return refuse('Only Haiku, Sonnet and Opus are permitted.')
-  if (second === 'max') return refuse('Max effort is prohibited.')
+  if (!model) return refuse(PERMITTED)
+  if (second === 'max') return refuse('ai-router does not use max effort.')
 
   const effort = second ?? USUAL_EFFORT[model]
   if (effort === 'xhigh') {

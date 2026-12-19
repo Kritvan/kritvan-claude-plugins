@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.4 (2026-12-19)
+
+Routing and limits are the same as in 0.1.3.
+
+### Added
+
+- The MIT license, an icon, and links to the repository in the plugin's metadata.
+- Install and uninstall steps in the plugin's README, and a note on which models it uses.
+
+### Changed
+
+- Messages, documentation and comments now use neutral wording for public use.
+- The README says up front that a session already on Fable may still use it as an advisor.
+
 ## 0.1.3 (2026-12-19)
 
 ### Fixed

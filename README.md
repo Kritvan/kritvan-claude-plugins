@@ -1,14 +1,14 @@
 # kritvan-claude-plugins
 
-`kritvan-marketplace`, the Claude Code plugin marketplace of Kritvan.
+Open-source plugins for Claude Code by Kritvan, published as `kritvan-marketplace`.
 
 | Plugin | What it does |
 |---|---|
-| [ai-router](plugins/ai-router/README.md) | Picks the smallest permitted Claude model and effort for each task, and shows why. |
+| [ai-router](plugins/ai-router/README.md) | Picks the smallest suitable Claude model and effort for each task, and shows why. |
 
 ## Install
 
-You need Claude Code v2.1.352 or later and read access to this repository on GitHub.
+You need Claude Code v2.1.352 or later.
 
 ```
 /plugin install ai-router --marketplace Kritvan/kritvan-claude-plugins
@@ -44,3 +44,7 @@ docs/superpowers/                 designs and plans
 4. Run `scripts/check.sh`. It finds new plugins by itself.
 
 Raise a plugin's `version` and update its `CHANGELOG.md` whenever you change it.
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 Kritvan.

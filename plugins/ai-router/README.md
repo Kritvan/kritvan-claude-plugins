@@ -4,7 +4,23 @@ Picks a Claude model and effort for each task, before the first request is sent.
 It uses local rules only: no extra model calls, API keys or services. It uses
 your existing Claude login and does not touch your permission settings.
 
-Needs Claude Code v2.1.352 or later. See the [main README](../../README.md) to install.
+It routes only to Haiku, Sonnet and Opus, at efforts up to `high`, or `xhigh` if you pin
+it. It does not route to Fable or use `max` effort, and it refuses a `/model` switch to
+Fable while it is on. If you need either, this plugin is not for you.
+
+One exception is out of its reach: in a session that is already on Fable, Claude Code
+may still consult Fable as an advisor, and a plugin cannot prevent that. Start sessions
+on another model, or see [Enforcing the model limits](#enforcing-the-model-limits).
+
+## Install
+
+Needs Claude Code v2.1.352 or later.
+
+```
+/plugin install ai-router --marketplace Kritvan/kritvan-claude-plugins
+```
+
+To remove it: `/plugin uninstall ai-router@kritvan-marketplace`.
 
 ## Routes
 
@@ -38,7 +54,7 @@ same text is pinned under the prompt. Neither is sent to the model.
 The output of `/route` is for you only. The model gets a short note that the
 command was handled, so it does not comment on it.
 
-Fable and `max` are always refused. While the plugin is on, `/model` and
+`/route` refuses Fable and `max`, and `/model` refuses Fable. While the plugin is on, `/model` and
 `/effort` do not change routing; use `/route`.
 
 ## Escalation
@@ -84,11 +100,11 @@ Change these with `/plugin configure ai-router@kritvan-marketplace`.
 Prompts and command output are read in memory to choose a route. They are never
 stored, logged or sent anywhere.
 
-## Banning Fable for everyone
+## Enforcing the model limits
 
-The plugin keeps every request it can reach off Fable, but anyone can disable a
-plugin, and some choices are out of its reach (see Limits). For a real ban, an
-administrator should add this to Claude Code
+The plugin keeps every request it can reach off Fable, but it can be disabled, and
+some choices are out of its reach (see Limits). To enforce the same limits across an
+organization, use Claude Code
 [managed settings](https://code.claude.com/docs/en/model-config):
 
 ```json
@@ -99,7 +115,8 @@ administrator should add this to Claude Code
 }
 ```
 
-This covers the session, subagents, skills and the advisor. `maxEffortLevel` bans `max`.
+This covers the session, subagents, skills and the advisor. `maxEffortLevel`
+rules out `max`.
 
 ## Tokens and cost
 
@@ -126,13 +143,13 @@ Run `node scripts/evaluate.mjs` to repeat the test.
 - In a session on Fable, requests go to a permitted model, but Claude Code may still
   offer Fable to it as an advisor, and a plugin cannot refuse that. Compaction is
   blocked there, because it would run on Fable. Run `/model sonnet`.
-- A plugin cannot change the session's own model, so a session that starts or
-  resumes on Fable is only warned about.
+- A plugin cannot change the session's own model, so it can only show a
+  warning when a session starts or resumes on Fable.
 - A plugin cannot see which model an agent's own file names. Its requests are still
   moved to a permitted model before they are sent.
 - A prompt typed while Claude works does not start a new task, so it cannot move
   that turn to a smaller model.
-- Disabling the plugin removes its limits. Use the managed settings above.
+- The limits apply only while the plugin is on. To enforce them, use managed settings.
 
 ## Develop
 
@@ -143,6 +160,10 @@ claude plugin test plugins/ai-router
 
 `hooks/register.ts` is the only file that talks to Claude Code. `request.ts` takes
 pasted material out of a prompt, `classify.ts` and `signals.ts` hold the wording
-rules, `policy.ts` the company table, `cost.ts` the prices, `shell.ts` and
-`outcome.ts` read checks and their results, and `router.ts` decides. When a prompt is misjudged, add it to
-"past misclassifications" in `tests/classify.test.ts` first, then fix the rule.
+rules, `policy.ts` the route table, `cost.ts` the prices, `shell.ts` and `outcome.ts` read
+checks and their results, and `router.ts` decides. When a prompt is misjudged, add it
+to "past misclassifications" in `tests/classify.test.ts` first, then fix the rule.
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 Kritvan.

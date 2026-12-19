@@ -5,7 +5,7 @@ import type { EngineInterface, PluginOptions, Register } from 'claude-code'
 
 import type { Route } from '../types'
 import { failureCount, judge, readCheck, type Outcome } from './outcome'
-import { clampEffort, clampModel, describe, familyOf, modelFor, parseOverride } from './policy'
+import { PERMITTED, clampEffort, clampModel, describe, familyOf, modelFor, parseOverride } from './policy'
 import { addUsage, bare, report, responseLine, statusLine, type Usage } from './report'
 import { INITIAL, joinTask, pin, recordCheck, recordEdit, startTask, unpin } from './router'
 import type { Cache, RouterState, Settings, Step } from './router'
@@ -21,8 +21,7 @@ const tokens = atom({ plugin: 'ai-router', key: 'tokens' } as const, {}, { shape
 const ROUTE_NOTE =
   'The user ran /route, a local command. ai-router has already answered it on screen. It needs no reply, action or mention.'
 
-const PERMITTED = 'Company policy permits only Haiku, Sonnet and Opus.'
-const NOT_PERMITTED = `${PERMITTED} This session is on another model. ai-router sends its requests to a permitted one; run /model sonnet to leave it.`
+const NOT_PERMITTED = `${PERMITTED} This session uses another model, so its requests go to a permitted one. Run /model sonnet to switch.`
 
 /** Who can send a prompt that is a person's: a notice or another program's message is not. */
 const PEOPLE: readonly string[] = ['composer', 'bridge', 'sdk', 'channel', 'slack-ping']
@@ -64,7 +63,7 @@ async function cacheOf($: EngineInterface): Promise<Cache> {
   return { ...cache, ttl: promptCache.ttl, leftMs: promptCache.expiresAt - (await $.clock.now()) }
 }
 
-/** The last gate before a request: whatever asked for it, policy holds. */
+/** The last gate before a request: whatever asked for it, the limits hold. */
 const permitted = <E extends { model: string; effort?: string | number }>(e: E) => ({
   ...e,
   model: clampModel(e.model),
@@ -139,7 +138,7 @@ export const register: Register = (on, options) => {
     return next(asked === undefined || familyOf(asked) ? e : { ...e, model: clampModel(asked) })
   })
 
-  // A plugin's own call to a model: not a task to route, only held to policy and counted.
+  // A plugin's own call to a model: not a task to route, only held to the same limits and counted.
   on('model.complete', async ($, e, next) => {
     const done = await next({ ...e, model: clampModel(e.model) })
     const answer = done.value
