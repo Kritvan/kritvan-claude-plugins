@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+node_modules/
+# Written by Claude Code when it loads a plugin from its folder
+.claude-plugin/types/
+plugins/*/tsconfig.json

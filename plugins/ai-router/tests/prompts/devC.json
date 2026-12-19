@@ -1,0 +1,602 @@
+[
+{
+"prompt": "whats the difference between a list and a tuple in python",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "fix grammar: \"We has deployed the new build yesterday and it are working fine\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "write commit msg for staged changes pls",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Can you explain what a goroutine is, in simple words?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "rename variable usrLst to userList in this file",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "summarize this README in 3 lines",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "format this json properly",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what does select_related do in django? short answer only",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Please make this message more polite for client: \"your api is wrong, fix it, we are waiting since monday\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "difference between docker CMD and ENTRYPOINT ?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "run gofmt style on this snippet and give back",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what is meaning of idempotent",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Translate this code comment from Hindi to English and keep it one line",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "sort these imports alphabetically",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "give me a good branch name for adding dark mode in the flutter app",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "fix the typo in the payment failed message, it says \"Paymnet unsuccesful\"",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "rename the function chkLogin to check_login in auth/utils.py, its only used in that file",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "need a one line commit message, i changed the jwt expiry text in the docs",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "Quick one, what is a deadlock? Someone asked me in interview and I could not explain",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "add a phone number field to the customer form and save it in the model, with migration",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Create CRUD api for suppliers in DRF. Fields: name, email, gst number, is_active. Add pagination also.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "write unit tests for services/invoice_number.py",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "the date filter on orders list is not including the last day, pls fix",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "sql query to get top 10 customers by total order amount this year",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Add a pull to refresh on the notifications screen in React Native",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "review my PR, it adds export to csv button on reports page",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "increase the gunicorn worker count to 5 and timeout to 60 in the config",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "write docs for the /v1/products endpoints, with request and response examples",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "go handler returns 200 even when product not found. should be 404",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add a lint step in github actions before tests, use ruff",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "In django admin show the created_at column and add search by email for the Subscriber model",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Kotlin: app crashes with NullPointerException when profile photo is null, line 84 of ProfileFragment.kt. Please handle it and show the placeholder image.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "make a management command which sends weekly summary email to all the managers",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "need endpoint for upload avatar, max 2mb, only jpg and png",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "SwiftUI list row text is cut off on small iphones, make it wrap to two lines",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add LOG_LEVEL env var to the helm values and use it in the deployment yaml",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "convert these 4 unittest classes to pytest style",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Write query to find the duplicate emails in users table, and show count of each",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add status dropdown filter in tickets page, backend and template both",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "make it better",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "check this file once",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "api not working pls see",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "On the payments page add a column for invoice date and align the amounts to right",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "login screen logo is too big on android tablets, reduce it and add some padding on top",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "fix the spelling in the header and also add a new page for FAQ with list and edit from admin",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "can you do something about the dashboard, client is not happy with it",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "explain what is a serializer and then create one for the Booking model with a basic list api",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "update the things we discussed with the team in the settings file",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "celery task sometimes runs twice, not always. no error in logs. cant understand why, please find the reason",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "test_order_sync passes on my machine but fails in CI about 1 in 6 runs. Find out why.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Some android users get logged out randomly, we cannot reproduce in office. Only Samsung devices I think. Need to investigate what is the cause",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "staging api gives 502 few times per day, nginx log shows upstream closed connection, app log shows nothing. where to look?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "push notifications arrive on ios for some users and for others never. same app version, same token format. why??",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Jenkins pipeline hangs on the docker build step every few days, restart fixes it. I want the root cause not another restart",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "django cache returns old value sometimes even after we delete the key. happens maybe 1 of 50 times in staging",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "the go service returns empty array for same request that worked 1 minute before, then works again. no deploy between. pls investigate",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Total in the nightly report is off by few rupees on some days only. I checked the query and it looks right. Dig into it and tell me whats going on.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "websocket disconnects after random time on mobile data but never on wifi, no idea why",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "flutter release build shows white screen on some phones, debug build is fine everywhere, nothing in crashlytics",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "add a retry to the sms sender, but first find out why it silently fails for some numbers on some days, we never could reproduce it",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "Write a test for the import job and also figure out why it skips random rows, different rows each time with the same file",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "small thing maybe, but the pod in our dev cluster restarts itself at odd hours with exit code 0 and nobody knows why",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "two workers are updating the same stock row and quantity goes negative. fix the race condition properly",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Our go consumer leaks goroutines, count goes from 200 to 40k in one day. pprof dump attached, find and fix the leak",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "refactor the orders app, views.py is 4000 lines. split to services, selectors and serializers, and keep all the tests green",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "product listing api takes 9 seconds with 200k rows, bring it under 500ms",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Implement offline mode in the mobile app: local db, sync queue, conflict handling and the backend endpoints for it",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "postgres deadlock detected when bulk update and the nightly sync run together, here is the log. please solve",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Move all the notification code (email, sms, push) from 6 different django apps into one shared module and update all callers",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "memory of the python worker grows until OOM kill after ~3 hours of processing images. fix the leak",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "build multi language support across backend, admin panel and both mobile apps, including translated emails",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "CI takes 48 min. Optimize the whole pipeline, parallel tests, layer caching, skip unchanged services. Target is under 12 min",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "concurrent map writes panic in our go gateway under load, need correct locking without killing the throughput",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "convert all class components to hooks in the react native app, around 70 screens, and remove redux where its not needed",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "android app startup is 6 sec on low end phones. profile it and make it fast",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Update the readme and also refactor the reporting package, it is used by 5 services and every one has own copy of the same logic",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "simple request: make search faster. it scans 3 million rows with ILIKE and joins 5 tables, users wait 12 seconds",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "rename some fields in the report api, and while you are there fix the race where two exports overwrite each other's file",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "add a tooltip on the chart, then build the live updates feature: websocket server in go, django events, and the client in flutter",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "PROD IS DOWN, all requests 500 after last deploy, help fast",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "design the database schema for multi tenant clinic app, with patients, doctors, appointments and billing. 500 clinics expected",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "someone pushed our aws secret key to public github repo, what to do now",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Review this PR, it changes how we verify the razorpay webhook signature and mark orders as paid",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "We want to split the django monolith into services. Suggest the architecture, boundaries, communication between services and the order of doing it.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "i ran delete without where on production orders table. how can i recover the data",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "plan migration from mysql 5.7 to postgres 16, 800 GB, max 10 minutes downtime",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "check our api for sql injection and IDOR problems, full security review pls",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "customers are charged two times since this morning on live, around 140 complaints already",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "review the role permission middleware in go, I want to be sure that a normal user can not reach admin routes",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Production db disk is 98% full and writes are starting to fail. What can I safely remove right now?",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "drop the old tenants schemas from the production database, list is in tenants_old.txt",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "pentest report says our file upload allows remote code execution. please fix this vulnerability",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Need system design for a ride booking backend, 50k concurrent drivers sending location every 4 sec. go + redis + kafka maybe, you suggest",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "make a detailed plan for moving 30 services from ec2 to kubernetes, with phases, risks and rollback for each phase",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "review the new OTP login and refresh token code before we merge it",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "user can open other users invoices just by changing the id in url!! live site",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "fix the button color on checkout, and also check the code which does the refunds, I am not sure it is safe against double refund",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "small cleanup: remove unused tables from prod db, I think nobody is using them",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "Write the release notes for 4.2, and after that rotate the db password, because it got printed in the public CI logs",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "can you look at this quickly, after the migration on live half of the users have empty address and the old column is already gone",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "add created_by to the tasks table, also we need to decide the whole db design for audit history across all modules, please propose",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "ok go with option 2",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "yes, continue with the next phase",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "why did you use a advisory lock there and not select for update?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "looks good. now do the same for the remaining two modules you listed",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Keep the retry logic you added but make the max attempts configurable",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "the tenant id is uuid, not integer. update your schema according to that",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "which files did you change in this refactor?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "no, we don't have redis in staging. can the plan you gave work without it",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Good. Can you split step 3 of the migration plan in smaller steps, my team will do it over two weekends",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "and what happens to the old workers when we roll this out?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "hmm ok, I understand the first part of your fix, but is the second index really needed?",
+"category": "followup",
+"mixed": true
+},
+{
+"prompt": "still same error",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "not fixed. stock is going negative again after your change",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "you broke the login, now nobody can sign in on staging after your refactor",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "I deployed your fix and memory is still growing the same as before, please check again properly",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "tests were green before your changes, now 23 are failing",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Deadlock came back today, so your solution did not work.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "its even slower now than before you optimized it, 14 sec",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "thanks, the sync part is ok now but the app crashes on opening since you changed the local db code",
+"category": "complaint",
+"mixed": true
+}
+]

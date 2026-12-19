@@ -1,0 +1,552 @@
+[
+{
+"prompt": "what is the difference between a process and a thread, explain simply",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "fix grammar: me and my teammate has completed the module yesterday and we are waiting for review. also give me a commit message for it, the module is the attendance report",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "commit message for: renamed getUsrData to getUserData across utils",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "explain what idempotent means in REST",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "rename variable tmp2 to retryCount in this line\nint tmp2 = 0;",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "summarise in 2 lines: Redis is an in-memory data store. It is used as a cache, a message broker and sometimes a primary database because it keeps data in RAM and so reads are very fast.",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "whats a closure in js",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "make this sentence more professional: pls send the invoice asap bro i am waiting since 2 weeks",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "convert to snake_case: userAccountBalanceInNaira",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what does CORS stand for",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "format this as a markdown table\nname age city\nRavi 24 Pune\nAmaka 27 Lagos\nTom 31 Leeds",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "difference between let and const?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "short commit msg for adding dark mode toggle to settings",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "explain big O of binary search in one paragraph for my viva tomorrow",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "is it 'a SQL' or 'an SQL' lol",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what is a webhook, i will integrate Paystack later but right now i just want the concept",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "add a loading spinner to the checkout button while the payment request is in flight, use the existing Button component",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "write unit tests for formatCurrency in utils/money.ts, cover NGN, INR and GBP",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "make the login page background a gradient from blue to purple and center the form",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "npm test output\n\nPASS src/auth/login.test.js\nPASS src/auth/session.test.js\nTests: 0 failed, 48 passed, 48 total\n\nall green. can you add one more test for empty email on the login form",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "sql to get top 10 customers by total order value in the last 30 days, postgres, table orders(customer_id, total, created_at)",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "update README with steps to run the project using docker compose, and also add a prettier config with single quotes",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "check this",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "review my PR pls, it only renames some css classes and moves the footer links. diff is small",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "WARNING: production badge is showing on staging build\n\nthe badge is in components/EnvBadge.jsx, just change the colour from red to amber",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add a .env.example with the keys we use, dont put real values",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "pls add pagination to the users table, 20 per page, we are using react-query",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "my docker-compose has this\n\nports:\n  - \"5432:5432\"\n\nchange the host port to 5433 because 5432 is busy on my mac",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "write a jest test for the OTP input component, it has 6 boxes and auto focuses the next one",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "convert this callback function to async await\n\nfunction getUser(id, cb) {\n  db.find(id, function(err, u) {\n    if (err) return cb(err);\n    cb(null, u);\n  });\n}",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add an eslint rule to ban console.log, config is .eslintrc.json",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "the security settings page has a toggle that says Two-Factor, change label to Two-step verification and fix the spacing under it",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "$ git status\nfatal: not a git repository (or any of the parent directories): .git\n\nok i forgot git init. can you create a proper .gitignore for my flutter project",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "write a dockerfile for my express app, node 20, port 4000",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "rename the Pay button text to Pay now on the cart page and add a small test for it",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "python script that reads sales.csv and prints monthly totals using pandas",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "tailwind: make the pricing cards stack on mobile and 3 columns on desktop. also quick explain rem vs px",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "add a retry button on the m-pesa payment failed screen, only UI, it should call the existing retryPayment() function",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "orders sometimes show wrong total only for some customers in Kenya, cant reproduce locally. no errors in the log. where do i even start looking",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "app crashes on startup only on Samsung phones android 12, works on pixel and emulator. crashlytics shows nothing useful",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "tests pass on my laptop but CI fails with\n\nError: read ECONNRESET\n    at TCP.onStreamRead (node:internal/stream_base_commons:217:20)\n\nrandom, sometimes rerun passes. why is this happening",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "cron job ran fine for 3 months now it skips some days. no error anywhere. server is ubuntu 22 on digitalocean",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "add a loading state to the verify page, and also some users never receive the OTP sms, others get it in 2 secs, i cant reproduce it. find out why",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "fix the typo in the header (Dashbord) and then figure out why invoices randomly show duplicate rows for a few users only",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "memory of my node process slowly goes up over days, restart fixes it, no idea which part is responsible",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Traceback (most recent call last):\n  File \"train.py\", line 88, in <module>\n    loss.backward()\nRuntimeError: CUDA error: device-side assert triggered\n\nhappens at random epochs not always. what is causing this",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "some users say they get logged out randomly, i checked token expiry its 7 days. works for me always. dont know why only them",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "unity build runs ok in the editor but android build shows black screen after splash. logcat has nothing",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "esp32 resets every few hours, brownout? watchdog? serial just shows\nrst:0x8 (TG1WDT_SYS_RST)\nand thats it",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "sql query takes 2 sec on my machine but 40 sec on the client's server with same data. why",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "date shows one day behind for users in UK in summer, others are fine. i think timezone but not sure how to prove it",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "two workers decrement the stock count at the same time and we oversell sometimes, i know its a race. fix it with proper locking in our node + postgres code",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "bump version in package.json to 2.4.0 and then convert our whole react class components codebase (around 120 files) to hooks and typescript",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "add multi-tenant support: organisations table, invites, per-org settings, touching the api, db and the dashboard ui",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "deadlock in my java service, thread dump shows two threads waiting on each others locks in OrderService and StockService. help me fix it",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Found one Java-level deadlock:\n=============================\n\"pool-2-thread-1\":\n  waiting to lock monitor 0x00007f3c14003a28 (object 0x000000076ab62208, a java.lang.Object),\n  which is held by \"pool-2-thread-2\"\n\nthis is the dump from our app, fix the locking order please",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "page with 5000 rows lags badly on scroll, need virtualization and also move the filtering to server side. react + django",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "first fix the indentation in app.py. then rewrite our python 2 scripts to python 3, about 40 files, keep tests passing",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "memory leak: websocket connections never get cleaned up in our go chat server, goroutines pile up in pprof and heap keeps growing. fix it",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "migrate express api from callbacks to async/await and split everything into routes/services/repos modules",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "build offline-first sync for our flutter field survey app: local sqlite, upload queue, conflict resolution, background sync",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "our ETL takes 6 hours for 50M rows in pandas, need to bring it under 1 hour, maybe polars or chunking, you decide",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "implement a notification system with email, sms and push, templates, user preferences, retry queue and an admin ui",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "refactor the game loop in my c++ engine to separate update and render threads, right now everything is in main.cpp 3000 lines",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "convert our REST endpoints to GraphQL, keep both working for now, and update the mobile client queries",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "react native app is janky, FlatList re-renders everything, need profiling and fixes across home feed, chat and profile screens",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "design the database schema for a multi-vendor marketplace with wallets, payouts and refunds, postgres. also first fix the typo in my footer text (Copywrite)",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "URGENT prod is down, API returns 502 for all users since 10 mins\n\n2026/12/19 09:12:44 [error] upstream timed out (110: Connection timed out) while reading response header from upstream\n\nwhat do i check first",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "I accidentally pushed my Paystack secret key to a public github repo 20 mins ago. give me a commit message for the cleanup and tell me what i should do about the key right now",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "review this middleware for auth bugs\n\nfunction isAdmin(req, res, next) {\n  if (req.query.admin === 'true') return next();\n  if (req.user && req.user.role === 'admin') return next();\n  res.status(403).send('no');\n}",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "i need to run DELETE FROM orders WHERE created_at < '2023-01-01' on the live db, how to do it safely",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "plan the rollout for moving our mysql to postgres with zero downtime, around 2M users",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "check my flutterwave webhook handler, i think someone can fake payments\n\napp.post('/webhook', (req, res) => {\n  const evt = req.body;\n  if (evt.status === 'successful') markOrderPaid(evt.tx_ref);\n  res.sendStatus(200);\n});",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "architecture for a fintech app in Nigeria: ledger, KYC, bank transfers. monolith or microservices? design it for a 3 person team. also what db would you use",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "our razorpay refund logic double refunds sometimes, please check refund.service.ts and fix. also rename the variable amt to refundAmount while there",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "review if users can access other users invoices by changing the id in the url, we use express + mongodb. and make the invoice tab colour green",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "ERROR: deadlock detected\nFATAL: remaining connection slots are reserved for non-replication superuser connections\n\nproduction db is rejecting connections right now and customers cant place orders. help",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "we need to drop the old users table in prod and move to the new one, write the migration plan with rollback. add a changelog line too",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "AWS keys in .env got committed to the repo history 3 weeks ago, need to rotate and clean the git history. how",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "design the JWT refresh token flow with rotation and revoke for our node app",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "add the footer year update, and implement password reset via email link, make sure its secure",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "write a migration to add a NOT NULL column to the payments table which has 30M rows, live db, no downtime allowed",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "someone ran truncate on prod customers table, we have a backup from last night. what do we do first",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "system design for a ride hailing app for Lagos, millions of location events per second, which db and queue should we use",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "is our UPI callback verification correct? are we validating the signature properly\n\nconst sig = req.headers['x-signature'];\nif (sig) { processPayment(req.body); }",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "add admin only access to the export endpoint, check the permissions properly so normal users cant hit it",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "first update the copyright year in the footer, then check whether our OAuth redirect_uri validation allows an open redirect",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "design the schema for an appointment booking system for a clinic with patient records and GDPR deletion requests, UK based",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "yes go ahead",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "the second one",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "ok but make the button a bit smaller",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "why did you use useMemo there?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "sure, do the same for the other files",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "nope keep the old name",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "A",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "its postgres 14 and yes use uuid",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "can you explain what that regex does",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "looks good, commit it",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "change the timeout to 30s instead",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "hmm which is better for me then, i have only 2 devs",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "that broke the build",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "nothing changed, same error",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "tried what you said, now getting\n\nTypeError: Cannot read properties of undefined (reading 'map')\n    at ProductList (ProductList.jsx:14)\n\nit was working before you touched it",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "you deleted my css for the navbar!! why",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "this is wrong, now the tests are failing\n\nTests: 12 failed, 0 passed, 12 total\n\nfix what you broke",
+"category": "complaint",
+"mixed": true
+},
+{
+"prompt": "bro the app wont even open now after ur change",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "$ npm run build\nERROR in ./src/App.js\nModule not found: Error: Can't resolve './Header'\n\nyou renamed the file and forgot the imports. broken",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "didnt work. i restarted the server also",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "the migration you wrote wiped the notes column values in my dev db, i lost all of them",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "its worse now, the page flickers and the layout is gone on mobile. undo it and try again",
+"category": "complaint",
+"mixed": true
+}
+]

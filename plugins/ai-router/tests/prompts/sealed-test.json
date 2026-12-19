@@ -1,0 +1,787 @@
+[
+{
+"prompt": "what is the difference between == and === in js",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Add pagination to the customers list API in Laravel, 20 per page, and return total count in the meta.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Prod is down since 10 mins, all API calls returning 502 after the last deploy. Need help right now.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "yes go ahead with option 2",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Our Jest suite fails maybe 1 in 8 runs on CI but never on my laptop. Find out why.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Two workers are picking the same job from the queue and sending duplicate invoices. Looks like a race between the select and the update, please fix it properly.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "fix it",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "commit msg for this diff pls",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Still the same error after your changes, the worker is getting stuck exactly like before.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Design the database schema for a multi-tenant hospital management system with patients, doctors, appointments and billing.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "write sql to get top 10 customers by order value for last month",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Users randomly get logged out of the android app, no pattern that we can see, nothing in crashlytics. Please investigate the root cause.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Change the button colour on the payments page to match our new brand blue #1A56DB and fix the padding on mobile.",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Split our OrderService god class into separate pricing, inventory and shipping modules without breaking the existing controllers. It is around 4000 lines and used everywhere.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "correct the grammar: \"We has deployed the fix yesterday and it is work fine now\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "why did you choose a mutex there instead of a redis lock?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Someone pushed our AWS access keys to a public GitHub repo. What to do first? Please also help me clean the git history.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Explain closures in simple words with one small example",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "create CRUD for product categories in django admin and DRF both",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Review this PR, it changes how we verify Razorpay webhook signatures and mark orders as paid.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Memory of the node service keeps climbing until the pod gets OOMKilled every 6 hours. We took heap snapshots and the socket listeners are never released. Fix the leak.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "ok and what about the retry part, will that also be covered by this?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "rename the variable pwd to password in LoginForm.jsx",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "The form validation message is not showing for empty email field in signup.component.ts, please check and fix",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Sometimes the API response takes 30 sec, sometimes 200ms. Same payload, same user, staging only. No idea what is going on, can you dig into it?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "No this broke the checkout flow also. Earlier at least orders were getting placed, now nothing is working after your refactor.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "We are moving from MySQL 5.7 to PostgreSQL 16, around 400 tables and 2 TB data. Prepare a migration plan with minimum downtime and a rollback strategy.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Format this json properly",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "write unit tests for utils/dateHelper.ts, cover leap year and IST timezone cases",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Fix the typo in the footer, and also redesign our whole service architecture so that each client gets an isolated deployment.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "Dashboard takes 14 seconds to load with 50k rows. Optimise the queries, the caching layer and the React rendering so that it comes under 2 seconds.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "looks good, now do the same for the remaining two modules we discussed",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Push notification comes twice on some iPhones only, not on all. Cannot reproduce on any of our test devices. Why could this be happening?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "can you look into the report thing, client is asking",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "What does HTTP 429 mean?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Add a new env variable SMTP_FROM_NAME in config and use it in the mailer",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "I ran a DELETE without a WHERE clause on the production orders table. Last backup is from 2 am. How do I recover?",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Implement offline sync in our Flutter app: local sqlite store, conflict resolution, background sync, plus the backend endpoints to support it.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "summarise this standup note in 3 lines for my manager",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Celery tasks are vanishing once in a while. No error, no log, they just never execute. Started around last week, need to find the actual reason.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Please explain the second step again, I did not get how the rollback will work in that case",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Add export to Excel button on the employee listing page",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Check our JWT refresh token implementation for security holes before we go live on Monday.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Deadlock found when trying to get lock, coming from the stock update and order cancel transactions running together. Rework the locking order across both services.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "not solved. deadlock is still coming in the logs, I just checked",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "write a readme section for how to run the project locally with docker compose",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Write a one line commit message for the auth middleware cleanup, nothing fancy",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "websocket disconnects at random after few minutes for some users behind office wifi, others are fine. tried increasing the timeout, no change. need rca",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Plan the architecture for a notification platform which will handle email, SMS, WhatsApp and push for 12 of our client products, about 5 million messages per day.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "make this better",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "go with the first approach but keep the old endpoint alive for one more release",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "sort these imports alphabetically",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "The date picker in BookingForm.vue is showing the previous day after saving. I think it is the UTC conversion. Please fix.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Customers are being charged twice on the live site since this morning. Need to stop this immediately and find which orders are affected.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Convert our entire AngularJS frontend module structure to lazy loaded Angular standalone components, around 35 screens and shared services included.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "what's the use of useMemo, when should i use it",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Review my PR, it adds a filter dropdown and one query param to the leads API",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Build passes locally and fails in Jenkins with a segmentation fault, but only on some agents. Same docker image everywhere. Please figure out what differs.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Your fix made it worse, now the memory is going up even faster and pods restart every hour.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Found that /api/users/{id} returns any user's data if you just change the id. Please check all the endpoints for the same problem and fix.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Update the node version from 18 to 20 in the Dockerfile",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Give me a better name for a function which checks if a user can refund a payment",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "Add a tooltip on the dashboard cards. Also the goroutines in the aggregator are leaking whenever a client disconnects, so fix that too.",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "done, I ran the migration you gave on staging. What is next?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Cron job ran twice on 3 days out of last 30, only one server, only one crontab entry. I have no clue how. Investigate please.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Create an API to upload profile picture to S3, max 2 MB, only jpg and png allowed",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "We need to drop the old partitions and purge 3 years of data from the production DB tonight. Write the steps and double check that nothing needed gets deleted.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "is it rebase or merge that keeps history linear?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Hi, the app is slow. Please check.",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Refactor the state management from Redux to Zustand across the full app, there are 22 slices and some of them depend on each other through sagas.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "One question, will this approach work if we run 3 replicas instead of one?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Write a query to find duplicate emails in the users table",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Review the role and permission checks in our admin panel, the client's auditor has raised concerns that a support user can approve refunds.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Tried it. Sync is still dropping records when two devices update together, so the issue is not fixed.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Some PDFs generate with blank pages, perhaps 1 in 200. Same template, same data works when I retry. What is causing it?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Design how we should break our PHP monolith into services. Team of 14, three clients on the same codebase, and we can't stop feature delivery.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "convert this var to const and let",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Add forgot password link text on the login screen, it should open the existing reset page",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Build the leave management module end to end: approval workflow, holiday calendar, payroll integration, email alerts and the manager dashboard.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "fix eslint warnings in src/components/Header.tsx",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Kafka consumer lag spikes every few days for around 20 mins and then comes down on its own. Nothing in the metrics explains it. Can you help me find the cause?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "perfect, can you also add a log line in that lock function so we can verify it on staging",
+"category": "followup",
+"mixed": true
+},
+{
+"prompt": "Rewrite this message politely for client: \"your server is bad that's why site is slow\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Our production Redis got wiped and all user sessions plus carts are gone. Is there any way to restore, and how do we prevent this?",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Need an event listener in Spring Boot which sends a welcome mail when a user registers",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "whats the difference between docker image and container",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Update the copyright year in the footer, and check why users sometimes see another person's name in the header. It happens rarely and we can't reproduce it on staging.",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "Make the CSV import faster. 5 lakh rows take 40 minutes now, the target is under 3. Streaming, batching, parallel workers, whatever it takes.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Do a security review of the file upload service, including path traversal, mime spoofing and public bucket access.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "this is not what I asked for, the report totals are still wrong and now the filters are also broken after your rewrite",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Add swagger docs for the vendor endpoints",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "need help with the login page",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "shorten this PR description to 2 lines",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Two threads are updating the wallet balance cache at the same time and the final value goes wrong under load. Make it thread safe across the service and the scheduler.",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "We have to shift all workloads from EC2 to EKS before March. Create a phased plan covering networking, secrets, CI/CD, monitoring and cutover.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "How long would the second phase you suggested take for a team of 3 devs?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "The gradle build started hanging at random since Tuesday, nobody changed any dependency. Sometimes it finishes in 3 min, sometimes never. Find the reason.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Show a loader while the orders API is being called in OrdersScreen.kt",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Write a comment above this function explaining what it returns",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Payment gateway callback is failing in production, 300+ orders stuck in pending and the client is on call with us. Please help urgently.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "PR review please: small css changes and one new prop in the Card component",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Replace the polling mechanism with websockets across the driver app, the customer app and the backend, with reconnect handling and fallback.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "what is idempotency in rest apis",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Checked on staging, the race condition is still there, two bookings got created for the same slot again.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Write a script to truncate the old audit tables on the live database, approx 80 GB. Also fix the spacing in the README.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "One customer in Dubai gets a blank screen after login, the rest of the UAE users are fine. No console errors in the recording she sent. Where should we look?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Add a status column in the tickets table with default 'open' and show it in the listing",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "change all single quotes to double quotes in this snippet",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "hmm ok, but then do we still need the outbox table which you added?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Design tables for a subscription billing system with plans, add-ons, proration, GST invoices and credit notes. It should support multiple currencies later.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Our ETL pipeline is eating 32 GB RAM and taking 5 hours. Profile it, restructure the transform stages and bring both down significantly.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Write cypress tests for the checkout page coupon field, valid coupon, expired coupon and empty input",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Selenium tests pass when run one by one but fail at random when the full suite runs. Order is not the issue, I already tried shuffling. Please get to the bottom of this.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Can you check if our login API is vulnerable to SQL injection and brute force?",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "bhai please check this and do the needful",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Give me regex for indian mobile number",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Set up nginx config to redirect www to non-www",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "The thread pool in the report generator gets exhausted because tasks wait on other tasks in the same pool. Redesign the execution flow so that it can't block itself.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Reverted your changes because the app was crashing on launch. The original problem is also still there.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "We suspect somebody got access to our production server, there are unknown cron entries and outgoing traffic to a strange IP. Guide me on what to do.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "skip the tests for now, just finish the remaining part of the migration",
+"category": "followup",
+"mixed": true
+},
+{
+"prompt": "Add search by name and phone in the patients listing, backend is FastAPI",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "is this sentence correct? \"Please find attached herewith the updated build\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Total in the invoice list is off by 1 rupee for a few records. Rounding is happening in InvoiceHelper.php I guess, please correct it.",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Intermittent ECONNRESET between two of our internal services, around 0.1% of requests. Network team says all ok from their side. Need to find where it originates.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Add multi-language support across the web app, the mobile app and the email templates, including RTL for Arabic and a translation admin screen.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Review the OTP login code I wrote. Check expiry, rate limit, and whether somebody can bypass it.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Rename the file paymentGatewayOld.js to legacyPaymentGateway.js and update the one import",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "Nope, same issue. Lag is still there after the index and the caching changes which you did.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "We want to merge the databases of two acquired products into one, with overlapping customers and different primary key types. Plan the whole thing, including validation and cutover weekend.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Create a reusable modal component in React with title, body and footer slots",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "App freezes for 5-6 seconds on some Samsung phones, only after it was in background for long. ANR traces don't point to our code. Please investigate.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Write the release note line, and refactor the common validation logic out of all 9 microservices into one shared library with versioning.",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "what is the command to undo last commit but keep changes",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Which files did you change for this refactor? List them so that I can inform the QA team.",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Need to rotate all production secrets, as an ex-employee still had access to the vault. Give me a safe order so nothing goes down.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Add a github action to run lint and tests on every pull request",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Virtualise the chat list, fix the re-render storm and reduce the bundle size. Scrolling is at 15 fps on low end phones and the problem is spread over many components.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Update the label on the profile page and review the new middleware that decides which admin can impersonate which user.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "The numbers in the analytics dashboard don't match the DB on some days, and match perfectly on others. Already checked timezone. Can you trace why?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Write a docstring for this python function",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "API is returning 500 when the address field is null, handle it in CustomerController",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Implement role based dashboards across the web, API and reporting modules, each role gets different widgets, data sources and export options.",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "after your changes the build itself is failing, and the original deadlock is also not gone. please look again properly",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Production disk is 99% full and postgres has stopped accepting writes. What can I safely remove right now?",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "update the thing we use for emails, it is old",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "what is the difference between authentication and authorization?",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "Async tasks in our .NET service deadlock under load because of mixed .Result and await calls across several layers. Clean it up from the controllers down to the repositories.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Use postgres advisory locks instead, as you mentioned in the alternatives, and update the plan accordingly.",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Seed script for 50 dummy products with images and prices, Prisma",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "We are building a UPI based lending app. Propose the overall system architecture with ledger, KYC, reconciliation and audit trail, keeping RBI guidelines in mind.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Once or twice a day a request gets a response meant for a completely different endpoint. Sounds impossible, but we have logs. Help me find how.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "It worked for 10 minutes and then the consumer got stuck again, so whatever you changed did not really fix it.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Break the circular dependencies between the user, order and notification packages in our Go monorepo. Almost every package imports the other one now.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "translate this error message to simple english for end users: \"Transaction aborted due to constraint violation\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Write API documentation for the coupon endpoints, with sample request and response",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "You fixed the leak in one service, but the gateway is still crashing with the same out of memory error.",
+"category": "complaint",
+"mixed": true
+}
+]

@@ -1,0 +1,552 @@
+[
+{
+"prompt": "whats the difference between a quaternion and euler angles, explain like im new to 3d",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Write a commit message for this: bumped minSdk from 24 to 26 and removed the desugaring workaround",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Can you fix the grammar in this release note: \"We has improved the scrolling performances and fix many crash on older phone\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what does volatile actually do in C",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Summarize this in two sentences for my skip-level: the Android team finished the Compose pilot on the profile tab, build times went up 8%, crash rate unchanged, and the designers want to continue with the feed next quarter.",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "rename tmpVal to filteredVoltage in this line\nfloat tmpVal = alpha * raw + (1.0f - alpha) * prev;",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "SPI vs I2C, when would you pick one over the other?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Turn this into a markdown table please: iPhone SE 375x667, iPhone 15 393x852, Pixel 8 412x915, Galaxy Fold 344x882",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what does this error mean in plain english? not asking to fix anything, just curious\nFATAL EXCEPTION: main\njava.lang.IllegalStateException: Can not perform this action after onSaveInstanceState",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "is it \"set up\" or \"setup\" in a button label",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "How do I say politely to a designer that the animation is too heavy for low-end phones? My English is not so good, two or three sentences is enough",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "explain what a deadlock is, I have an interview tomorrow and I always mix it up with livelock",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Shorten this PR title to under 60 chars: Update the onboarding carousel component so that it respects the reduced motion accessibility setting on iOS and Android",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what is the css :has() selector for, and also give me a one line commit msg for \"removed unused sass mixins\"",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "Sort these alphabetically and drop the duplicates: lodash, zustand, axios, clsx, zod, axios, immer, clsx",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "What's the usual meaning of P50 vs P95 frame time? I keep seeing it in our perf reports and I manage people, not shaders.",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "add a pull to refresh on the orders list screen, we use FlatList",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "The card number field on the payment page has 12px of padding and every other input has 16. Make it match.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Write unit tests for the ring buffer in src/util/ringbuf.c, cover wraparound and the full/empty cases. We use Unity (the C test framework, not the engine).",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "login screen: logo is too big on ipad, cap it at 180pt wide",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "our CI prints this on every run and it's just noise, can you change the log level to debug for that message\n[ERROR] production config not found, falling back to defaults\n[ERROR] production config not found, falling back to defaults\nBuild finished, 0 failed, 212 passed",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "make it better",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Add a coyote time of 0.1s to the player jump in PlayerController.cs, exposed in the inspector",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "i need a sql query that gives me daily active players per region for the last 30 days, table is sessions(player_id, region, started_at)",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Please review PR 418, it's only the new empty state illustrations and their copy for the search tab.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "The green \"Production\" badge in the admin header should be orange, and \"Staging\" should be grey. Colors are in tokens.json",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "update the README with the steps to flash the board with openocd, right now it only explains st-link utility",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Add this key to the German and French localization files too, with proper translations\n{\n  \"errors.permission_denied\": \"Permission denied. Ask your admin for access.\"\n}",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "convert this class component to a function component\nclass Badge extends React.Component {\n  render() {\n    return <span className={this.props.tone}>{this.props.label}</span>;\n  }\n}",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Dark mode toggle in the settings page, persist the choice in localStorage. Then write me a short changelog line for it.",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "on the security page in our docs site the sidebar link goes to /secuirty, fix the slug and add a redirect",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "gradle complains after I added the new module, I think I just forgot the namespace line. add it pls\nFAILURE: Build failed with an exception.\n* What went wrong:\nA problem occurred configuring project ':feature:wallet'.\n> Namespace not specified. Specify a namespace in the module's build file.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "look at the thing in the utils folder",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Set up prettier and eslint for the repo, tabs not spaces, and make it run on pre-commit with husky",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Need a script that takes our Jira CSV export and prints story points per engineer per sprint. Python is fine, no pandas if possible.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "what's a debounce again? and please add one, 300ms, to the search box in CatalogHeader.tsx",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "The inventory tooltip gets cut off at the right edge of the screen. Flip it to the left side when there's no room.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Add a low battery event to the BLE status characteristic, bit 3 is free, send it when voltage < 3.4V",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Some testers see a blank white screen when opening the app from a push notification, but only on Xiaomi phones and only sometimes. I can't get it to happen on mine. Where is it coming from?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "snapshot tests pass on my macbook and fail on the github runner, same node version, same lockfile. no idea why",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "The temperature sensor returns 85.0 maybe once every couple of hours and then goes back to normal readings. Wiring looks ok. Help me find why",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "players on the steam deck report that the camera slowly drifts left, nobody on windows has it, controllers are not the same either. can you figure out the cause",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "any idea why this happens? only in release builds, debug is perfect\nThread 1: EXC_BAD_ACCESS (code=1, address=0x10)\n#0 swift_retain\n#1 closure #1 in FeedViewModel.loadNext()\n#2 thunk for @escaping @callee_guaranteed () -> ()",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Fix the typo in the footer (\"Contcat us\") and also find out why the footer disappears for some Safari users, we got four reports and can't reproduce any of them",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "board resets itself at random, sometimes after 10 minutes sometimes after 2 days, the reset reason register says watchdog but every task feeds it as far as i can tell",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Our analytics shows 6% of sessions with a negative duration. Started around the November release. I would like to understand where these come from before anyone changes code.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "why does the same build hash differently on two machines, we need the firmware image to be reproducible and it's off by a few bytes every time",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "font looks blurry only on one colleague's external monitor, electron app, other electron apps look fine there. what could it be",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "E2E test for the avatar upload goes red about one run in seven. Please work out what's different in those runs, then add a comment in the test explaining it.\n  1) uploads avatar\n     TimeoutError: locator.click: Timeout 30000ms exceeded.\n     waiting for getByRole('button', { name: 'Save' })",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "Sound effects sometimes play twice in the web build of our game. Not in the editor, not on desktop. Seems more frequent in second level but maybe is my imagination",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "date picker shows the previous day for a handful of customers in Brazil, the rest of Brazil is fine??",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "We have a race between the BLE disconnect callback and the write queue flush: callback frees the connection handle while the flush task is using it. Needs a proper fix, not a delay.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "convert the whole app from Redux + sagas to Zustand and React Query, around 40 slices, keep the tests green along the way",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Scrolling the feed drops to 35 fps on mid range android. I profiled it, it's image decoding on the main thread plus too many recompositions. Get it to a steady 60.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "texture memory keeps growing every time we change level, the addressables handles from the old scene are never released. track all of them and release properly across the loader, the UI and the audio modules",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Implement offline mode for the notes feature: local store, sync queue, conflict handling, and the UI indicators in the list, editor and settings screens",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "two tasks take i2c_mutex and display_mutex in opposite order and lock each other up, here is the dump. please restructure the locking\nTask sensor  BLOCKED  waiting: display_mutex  holds: i2c_mutex\nTask ui      BLOCKED  waiting: i2c_mutex      holds: display_mutex\nTask idle    READY",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Add rollback netcode to our 2 player fighting game. Right now it's delay based, input goes through InputRouter and the sim is already deterministic.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "bump the version to 3.2.0, update the changelog, and split the 6000 line MainActivity into feature modules with their own view models and navigation",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "port our UIKit checkout summary, cart and wishlist screens to SwiftUI, sharing one set of components, visual behavior must stay the same",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "The webview leaks on every close, heap snapshot shows detached DOM nodes held by our message bridge listeners in three different packages. Clean it up everywhere.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "our js bundle is 4.1 MB, i want it under 1.5. code splitting, tree shaking, replacing heavy libs, whatever is needed. Also the hero title should be bold",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "Rewrite the interrupt driven UART driver to use DMA with double buffering, on all four ports, and adapt the modem, GPS and logging layers that sit on it",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "enemy pathfinding takes 14ms per frame with 200 units, need it under 2ms. Think jobs + burst or flow fields, you choose, but do the implementation",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Move the codebase from JavaScript to strict TypeScript. 310 files, three packages, no any allowed at the end.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "add live collaborative cursors and selections to the level editor, needs the websocket service, the canvas renderer and the undo stack to all know about multiple users",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "app is down for everyone since 14:20, api gives 502 on every call, we are losing orders. help",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Design the backend architecture for matchmaking: about 50k concurrent players, 4 regions, parties up to 5, skill based. I want to see components and tradeoffs before we write anything.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "i pushed the google play signing key to a public repo yesterday evening, what do i do now",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Review the biometric unlock code in SessionVault.kt, I'm worried that someone can bypass it by killing the app mid-prompt",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "need a db schema for a guild system: members, ranks, shared bank, invitation history. postgres",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Plan the rollout of firmware 5.0 to 80,000 thermostats in the field. The bootloader changes too, so a bad update means a truck roll.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "fix the spacing in the profile header, add a test for the date formatter, and oh the refund endpoint lets you refund the same order twice, fix that as well",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "I ran the cleanup script against the live database instead of staging and the user_saves table is now empty. Last backup is from 3am. How do we get the data back?\nDELETE 1849223\nQuery returned successfully in 41 secs.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "refresh tokens don't get revoked when user changes the password. please correct it",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Write me a nice commit message for the icon update, and then go through the new role checks in the admin API, because a support agent could open the billing section yesterday.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "We have to move 2 TB of player profiles from Mongo to Postgres with no downtime, please propose the phases, the checks between them and the way back if it goes wrong",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "validate the apple in-app purchase receipts on server side, currently we trust whatever the client says",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "drop the legacy_devices and legacy_events tables in prod, nobody uses them. And update the wiki page that mentions them",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "Is our OTA update signature check correct? It looks to me like a failed verify still falls through to the flash step\nif (verify_sig(img, len) != 0) {\n    log_err(\"bad signature\");\n}\nflash_write(APP_ADDR, img, len);",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "As we go from one team to four, I'd like to decide if the mobile app should become a modular monorepo or separate repos with published packages. Give me an architecture proposal and, at the end, a three line summary for the VP.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "crash rate jumped to 31% right after the 8.4 release went to 100%, users can't open the app at all, reviews are exploding. what should we do first",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "check my PR for the password reset flow pls, mostly the token expiry part",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Our Stripe webhook handler doesn't verify the signature header. Add the verification, and while you are in that folder rename utils2.ts to format.ts",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "what's the keyboard shortcut to format a file in xcode? also somebody posted our firebase admin credentials in the public discord an hour ago and I need to know how to rotate them without breaking the live game",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "Parents can see the chat history of children that are not theirs if they change the id in the url. Fix the access check, then add the missing aria labels on that page.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "how should we structure the telemetry pipeline from devices to dashboard? 12k devices, one message every 5 s, must survive a day without connectivity. Looking for a system design, not code",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Tidy up the imports in the settings module, the linter is complaining. In the same module, PIN attempts are not limited so anybody can brute force the parental lock, that must be closed too. And the toggle color is slightly off from the Figma.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "yes go ahead",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "the second one, but keep the name from the first",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Why did you put the timer in the parent component and not in the hook?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "a bit smaller, and more rounded corners",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "It's an STM32L4, and no, we don't use an RTOS.",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "perfect thanks, do the same for the other two screens",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "hmm let me think about it, what would you do in my place?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "skip the tests for now, just the first three steps of your plan",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "did you also change anything outside the Audio folder?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "here is the output you asked for\n$ xcrun simctl list devices booted\n-- iOS 26.1 --\n    iPhone 17 (4C1E77A0) (Booted)",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "no need for the extra config flag, hardcode it",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "B. And can you explain shortly what the downside is with that one?",
+"category": "followup",
+"mixed": true
+},
+{
+"prompt": "nope, same crash",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "now the whole navbar is gone on mobile",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "You said this would compile. It does not.\nsrc/motor.c:88:5: error: implicit declaration of function 'pwm_set_duty_ns'\nsrc/motor.c:91:12: error: 'PWM_CH3' undeclared\nmake: *** [build/motor.o] Error 1",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "didnt work",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "The character falls through the floor since your last change. Before it was only clipping a little on slopes, so this is worse than where we started.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "I ran what you gave me and got this, so the dependency bump you made is wrong\nnpm ERR! ERESOLVE unable to resolve dependency tree\nnpm ERR! Found: react@19.1.0\nnpm ERR! peer react@\"^18.0.0\" from react-native-swipe-cards@2.4.1",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "that's not what I asked for, I wanted the list to collapse and you deleted it",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "tests were all green before you touched the reducer, look now\nTests: 17 failed, 203 passed, 220 total\nTypeError: Cannot read properties of undefined (reading 'items')",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Keyboard covers the input again, exactly like before. I rebuilt from clean and tried on two devices, nothing has changed from the edit you did.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "ok the animation is smooth now but the button does nothing when i tap it, you must have removed the handler. put it back, and also the shadow looks different than before",
+"category": "complaint",
+"mixed": true
+}
+]

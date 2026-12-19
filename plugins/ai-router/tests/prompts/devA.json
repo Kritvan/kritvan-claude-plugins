@@ -1,0 +1,602 @@
+[
+{
+"prompt": "whats the difference between hasMany and belongsToMany",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "write a commit msg for the staged changes pls",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Fix the grammar: \"We has updated the plugin and client can now able to upload the images\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "rename $usr to $user in this function",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "In Vue 3, when should I use ref vs reactive?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "format this array to PSR-12",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "summarise this client email in 2 lines so I can paste it in Slack",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what does php artisan optimize:clear actually clear?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "make this sentence sound more polite: \"You did not send the logo, we can't continue\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "is there any difference between wp_enqueue_script and just putting a script tag in header.php",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "sort these translation keys alphabetically",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Explain what a closure is in PHP, short example please.",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "give me a better name for a method that returns only the active subscribers",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "correct the spelling in this README paragraph",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Rename the label \"Card No\" to \"Card number\" on the checkout form, nothing else",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "need a commit message, I fixed the typo on the login screen",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "what is a deadlock in mysql? just the general idea, we don't have one",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "Proofread this note to the client about last night's outage, it's already resolved: \"The site were down for 20 minute and is now restore.\"",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "whats 301 vs 302 redirect",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "add a phone column to the customers table and show it in the admin list",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Create a CRUD for testimonials in Laravel: model, migration, controller, form request and blade views. Follow how we did the FAQ module.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "the date on the invoice PDF shows as m/d/Y, should be d/m/Y. its in InvoicePdf.php",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "write phpunit tests for CouponService",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "I need a query to get all customers who ordered in October but not in November",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Register a custom post type \"Projects\" with a \"Sector\" taxonomy, and add an archive template to the child theme.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "pagination loses the search filter when i click page 2 on the products list, can you fix",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add a loading spinner to the submit button in ContactForm.vue and disable it while sending",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Review this PR please, it adds a export to CSV button on the reports page",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "document the endpoints in routes/api.php in a markdown file",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "change the queue connection to redis in the staging env file and the config",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Build an API endpoint GET /api/branches that returns active branches with opening hours, use a resource class.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "mobile menu doesnt close after clicking a link, header.js",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "make a shortcode [latest_posts count=3] that prints the cards like in the figma",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Validation: the VAT number field should be required only when the account type is company",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add a seeder with 50 fake properties, with images",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "undefined array key \"city\" in AddressController line 48, fix it",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Send a welcome email when someone subscribes to the newsletter. Mailable + blade template, plain design is fine.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "update the ACF field group so the hero block has an optional second button",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "write a sql to count orders per month for 2026 grouped by status",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "convert this options api component to script setup",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "can you look at the homepage",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "make it better",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "The footer needs some work, client isn't happy with it. Do what you think is right",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "put the new trust badges under the pay button on the payments page, images are in /public/img/badges",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "center the logo on the login screen and swap the background image, it looks off on tablets",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "fix the typo in the welcome banner and also add a dismiss button that remembers the choice in localStorage",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "something with the form, check it",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Explain what a Laravel policy does in one line, then build me a simple CRUD page for office locations",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Some users get logged out randomly, maybe once or twice a day. No pattern I can see, nothing in laravel.log. Can you find out why?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "the cron import works on my machine and on staging but on the live server it skips some rows on some days, no error. not urgent but i need to know the cause",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Contact form emails arrive sometimes and sometimes not. SMTP logs say sent every time. Where are they going??",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "one test fails about 1 in 10 runs in CI, never locally. figure out why",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "After the WP 6 update the editor goes blank for one specific user only, other admins are fine. Same role, same browser. I've no idea what's happening.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "vue component shows old data every now and then after saving, refresh fixes it, can't reproduce it on purpose. please investigate",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Getting a 419 on the enquiry form but only from some iPhones, and only sometimes. Need the root cause, not a workaround",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "why would a scheduled job run twice on some nights? only one server, withoutOverlapping is on, i checked crontab already",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Totals in the weekly report are off by a few cents on certain weeks and I can't work out which orders cause it. Dig into it please.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "images randomly 404 on staging then come back after few minutes, nobody deploys anything in between",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "webhook from the CRM gets ignored around 5% of the time, we return 200 but nothing gets saved. trace where it dies",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Add a tooltip to the stock column, and also find out why the stock number is sometimes wrong for a few products, we've never been able to reproduce it",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "small thing maybe: the search on staging returns nothing about once an hour, then works again. No errors, no deploys, config looks fine. What is going on?",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "the session on our dev site gets mixed up language wise, german visitor sees french now and then, cant trigger it myself. find the reason",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Two workers pick up the same booking and we end up with double reservations. Fix the race condition properly, with locking.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "product listing takes 9 seconds with 80k products, get it under 1s. queries, indexes, caching, whatever is needed",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "refactor the 3000 line OrderController into services and actions, keep behaviour the same",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "queue worker memory keeps growing until it gets killed after ~2k jobs, find the leak and fix it",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Build a multi-language module across the whole app: admin translations UI, API, Vue frontend, language switcher, and fallback for missing strings.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "we get \"Deadlock found when trying to get lock\" when the stock sync and the order import run together on staging. please solve it",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Move all the duplicate pricing logic from the shop, the quotes module and the admin into one shared package and update every usage",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "implement the events feature: calendar, ticket types, waiting list, reminder emails, admin reporting and the vue booking widget",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Dashboard does 400+ queries per load. Remove the N+1s across all widgets and add caching with correct invalidation",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "convert the whole jQuery admin to Vue components, around 25 screens, shared table and form components please",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "the woocommerce product import of 50k rows runs out of memory and takes 3 hours, rework it in chunks with queued batches and make it fast",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Replace direct Eloquent calls with repositories in the catalog, customers and shipping modules. Tests must stay green.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "counter for coupon usage goes over the limit when lots of people submit at the same second, make it safe under concurrency",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "browser tab hits 2GB after leaving the live orders board open all day, listeners never get cleaned up across the components. fix",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "rename the Report class to SalesReport and while you're there split the whole reporting module into separate query, export and scheduling layers",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "quick one: change the button colour on the search page, and make the search itself fast, it scans 2 million rows with LIKE across 6 joined tables",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "write the docs for the notifications module after you've rebuilt it to support email, sms, push and in-app with per-user preferences",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "PRODUCTION IS DOWN, 500 on every page since the deploy 5 min ago",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "design the database schema for a multi-tenant booking platform, about 200 hotels, each with rooms, rates and seasonal pricing",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "someone pushed the .env with the live Stripe keys to a public github repo, what do we do now",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Do a security review of our file upload endpoint, we accept pdf and images from guests",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Review this PR, it changes how we verify the payment webhook signature",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "i ran an update without where on the live users table, all emails are the same now. help",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Plan the migration from Laravel 8 to 12 for the client portal, with steps, risks and a rollback for each phase.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "customers are being charged twice on the live shop right now",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "should we split the monolith into services or stay modular? 4 devs, 3 products, shared customers. propose an architecture",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "drop the old_orders and old_customers tables on the live db",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "wordpress site got hacked, it redirects to a casino page and there are unknown admin users",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "check our roles and permissions middleware, can an editor reach admin routes somehow?",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "We're moving 12 WordPress sites from shared hosting to AWS with no downtime. Make the full plan including DNS, database sync and email.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "is this raw query open to sql injection? DB::select(\"select * from leads where email = '$email'\")",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "live checkout stopped working an hour ago, no orders coming in, client is calling every 5 min",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Review the password reset and 2FA code before we release it",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "last night's backup job overwrote the uploads folder, 3 years of client files gone from the server. can we recover anything",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "design how the ERP, the webshop and the mobile app should exchange stock and orders, which system owns what, and what happens when one is offline",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "write a commit message for this and then truncate the sessions and logs tables on production",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "fix the spacing on the profile page, also I noticed you can see another customer's invoices by changing the id in the url",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "hey no rush but i think the api token for the live mail account is visible in our public js bundle, can you also tidy the imports in that file",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "add a notes field to the orders form, and work out the complete table structure for the new subscriptions product: plans, renewals, invoices, credits",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "yes go ahead with option 2",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "ok continue with the next phase",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "why did you pick a lock in redis instead of a db lock there?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "looks good, but keep the old method names so the other modules don't need changes",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Nice. Can you use the same approach you just did for the remaining two services as well?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "1. yes 2. no, leave the legacy table 3. whichever is easier",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "which of the files you changed should I review first?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "make the cache time you just added 10 minutes instead of 60",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "go on",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "hmm ok, and what happens to the jobs already in the queue when we deploy this refactor of yours?",
+"category": "followup",
+"mixed": true
+},
+{
+"prompt": "Good, that works now. Before we move on, shorten the plan you made and drop the part about the CDN",
+"category": "followup",
+"mixed": true
+},
+{
+"prompt": "still not working, same error as before",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "You broke the filters. They worked before your refactor.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "nope, the double bookings are still happening after your fix",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "now the whole admin is blank after what you changed, please check again",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "I tested it and the page is just as slow as it was, 8.7 seconds. Your indexes did nothing",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "that didnt solve it, memory still climbs and the worker died again after 1 hour",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "thanks, import is faster but now half of the products have no price, that was fine before your change",
+"category": "complaint",
+"mixed": true
+},
+{
+"prompt": "are you sure you fixed it? i still get the deadlock when i run both imports",
+"category": "complaint",
+"mixed": true
+}
+]

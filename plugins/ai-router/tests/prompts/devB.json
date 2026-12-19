@@ -1,0 +1,602 @@
+[
+{
+"prompt": "whats the difference between interface and type in typescript",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Fix the grammar: \"We has deployed the new version yesterday and it working fine now\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "write me a commit msg for the staged changes",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "When would I use useMemo vs useCallback?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "rename the variable usrLst to userList in this file",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Summarize this PR description in two sentences for the release channel.",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "run prettier on src/utils/date.ts pls",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what does ?? do in js, is it same as ||",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "make this slack message sound more polite: \"you broke staging again, fix it\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Explain idempotency like I'm a junior dev",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "sort these imports alphabetically",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "is 204 or 200 the right status code for a successful delete?",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Turn this list of ticket titles into bullet points, keep the ids in front",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what is a left join again",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "shorten this jsdoc comment to one line",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Need a commit message for the fix we made to the Stripe webhook signature check, conventional commits style",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "fix typos in the error text on the password reset page: \"Your pasword link has expird\"",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "rename PaymentBtn to PaymentButton, its only used in this one file",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "Can you proofread this incident email before I send it to customers? Everything is already resolved, I just want the English to be clean.",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "Add a page at /admin/coupons that lists coupons with create, edit and delete. Use the same table component as the products page.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "write unit tests for formatCurrency.ts, cover negative numbers and zero",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "the date picker shows yesterday when i select a date, probably timezone thing in DateField.tsx. fix it",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Give me a query for all users who signed up last month but never placed an order",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add pagination to GET /api/orders, limit and offset is fine",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Update the README with steps to run the project locally using docker compose",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "bump lambda timeout to 30s in serverless.yml for the thumbnail function",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "review my PR, it adds a filter dropdown to the invoices list",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Form submits twice when I hit enter in ContactForm.tsx, please fix",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "create an endpoint to upload a profile picture to s3 and save the url on the user row",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "need zod validation on the create project route, name required, max 80 chars, description optional",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Empty state for the notifications panel is missing. Add an icon and the text \"You're all caught up\".",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "export to csv button on the reports table",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Write playwright tests for the search page: typing a query, clearing it, and the no results message.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "sql to count orders per day for the last 30 days, include days with zero",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add NEXT_PUBLIC_SENTRY_DSN to the env example and read it in the sentry config",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "the sidebar overlaps the content on ipad width, can u fix the css",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Document the query params of our /v1/products endpoint in the openapi file",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Add a soft delete flag to the comments API so deleted comments stop showing up in the list response",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "hook up the settings form to PATCH /api/me and show a toast on success",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "getting \"Cannot read properties of undefined (reading 'map')\" in ProductList.tsx when the api returns no items",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "make it better",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "can you look at the dashboard, something is off",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "On the payments page, move the total above the card form and make the button full width on mobile",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "add a show/hide eye icon to the password field on the login screen",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "what's a debounce, and can you add one to the customer search input? 300ms",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "fix the typo in the header and also add a status column to the shipments table, api already returns it",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "orders stuff needs updating, see the ticket",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Write a test for the checkout summary component, just check that it renders the line items and the discount row",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "About 1 in 50 requests to our staging api returns a 502 and there is nothing in the app logs. Can you find out why?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "this jest test passes locally but fails randomly in CI, maybe every 5th run. no idea why",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "some users see the old avatar for hours after changing it, others see it right away. cant reproduce on my machine. figure out whats going on",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Hydration error shows up only on some page loads in Safari, never Chrome. I've checked the obvious stuff like dates and window usage. Need the root cause.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "websocket disconnects after a random amount of time, sometimes 2 min sometimes 40. help me investigate",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "the nightly sync job skipped 13 records last tuesday and none since. Same code, same config. Why?",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "SQS messages occasionally get processed twice even tho we delete them after handling, trace through it and tell me where its coming from",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Our dev Lambda sometimes takes 9 seconds to answer and it's not cold starts, I checked. Dig into it please.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "emails go out with the wrong language every now and then. user locale in db is correct. i'm lost",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "next build fails on one teammate's laptop with a module not found error, works for the other 6 of us, same node version, same lockfile. what could cause this",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Cart total is off by one cent for a few customers and I can't find a pattern. Please find the actual cause before changing anything.",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "redis cache returns stale product data once in a while, invalidation code looks right to me. dig in",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Add a loading spinner to the uploads page, and also work out why uploads hang at 99% for some people, we have never managed to reproduce it",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "users on staging get logged out at random, maybe twice a day, nothing in the logs. can you find why and then write a short summary for the team",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "Two workers pick up the same job at the same time and both write to the results table. Fix the race properly, not with a sleep.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "we get postgres deadlocks when bulk import and the inventory updater run together, fix the lock ordering",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "node process memory climbs from 200mb to 1.5gb over a day, heap snapshot shows listeners piling up in the event bus. track down the leak and fix it",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Refactor all of our class components to hooks across the app, about 70 files, keep behaviour identical",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "The product listing endpoint takes 4s with 200k rows. Get it under 300ms, you can touch the queries, indexes and caching.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "build the notifications feature end to end: api, sqs worker, email templates, in-app bell, and user preferences screen",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "pull the duplicated pricing logic out of web, admin and the worker into a shared package and switch all three over to it",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Our main bundle is 2.8 MB. Split it up, lazy load the heavy routes and get rid of whatever we don't need.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "replace redux with zustand everywhere, stores + components + tests",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Implement multi-language support across the web app, the emails and the PDF generator, with a fallback to English",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "typing in the big grid lags badly with 5k rows, profile it and fix the rerenders, probably needs virtualization and the context split up",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "db connections are leaking when a transaction throws, pool runs dry after an hour under load. fix it in every repository class",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Add real-time collaboration to the notes editor, so server, client sync, presence cursors and conflict handling",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Break up the 4,000 line orderService.ts into sensible modules and update every caller. Tests must stay green.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "update the changelog and then convert the whole api package from callbacks to async/await, it's around 45 files",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "small one: rename the Job type to Task. also two tasks can finish at once and overwrite each other's progress, needs a proper concurrency fix",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "can you write tests for the report generator and while you're there make it stream instead of loading everything in memory, it touches the api, the worker and the s3 layer",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "PROD IS DOWN. every request returns 500 since the deploy 10 min ago",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Design the database schema for a multi-tenant billing product with organisations, seats, plans and usage records",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "someone pushed our aws access keys to a public github repo, what do i do right now",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Review this PR, it changes how we verify JWTs and refresh tokens",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "we need to move from a single rds instance to aurora with no downtime, plan it out",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "i ran an update without a where clause on the live customers table. how do we get the data back",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Check our API for SQL injection and broken access control, list everything you find by severity",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "should we split the monolith into services or keep it? 12 devs, 3 products, Postgres, ECS. Propose a target architecture.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "customers are being charged twice in production since this morning",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "drop the legacy_events table on the production db and clear its s3 backups",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Please review the refund logic in refunds.ts before we ship, especially partial refunds and rounding",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "user A can open user B's invoices by changing the id in the url. fix asap",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Plan the migration from the pages router to the app router for our whole product, with phases, risks and a rollback path",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "live db cpu is stuck at 100% and checkout is timing out for everyone, help",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "How should we model permissions in postgres? Need roles, teams, per-project overrides and an audit trail. Want a schema I can take to the team.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "go through the new role check middleware and tell me if there's any way to bypass it",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Design an event-driven setup for order processing on AWS that can handle 10x our current traffic, and explain the trade-offs between SNS, SQS and EventBridge for it",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "fix the button colour on the pricing page, oh and I think our stripe secret key is in the client bundle??",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "quick question, is it ok to run prisma migrate reset on prod? the migration history is messed up and I want it clean",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "Add a notes field to the customer form. Also yesterday's cleanup job seems to have removed real customer rows in production, please look at that too.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "tidy up the formatting in session.ts and do a proper security review of it, we go live with sso on monday",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "write a commit message for this and then force delete the old production cluster, we dont need it anymore i think",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "yes go ahead with option 2",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "ok now do the same for the worker package you left out",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "why did you pick a advisory lock there instead of select for update?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Looks good. Continue with phase 2 of the plan.",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "can you keep the old function names in that refactor so the diff is smaller",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "no, tenants can't share users. adjust the schema you just proposed",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "which of the files you changed should i review first",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "keep going",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Use Redis for that cache layer instead of in-memory, we run 4 instances",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "the staging one, not prod. and yes to your second question",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "nice, that works. does the new queue setup you built also cover retries or is that still open?",
+"category": "followup",
+"mixed": true
+},
+{
+"prompt": "still broken, same deadlock error as before",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Your refactor broke the build, 23 type errors now",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "nope. memory still goes up the same way after your fix",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "that didnt help at all, page is even slower than it was",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "You said the race condition was fixed but I just got duplicate rows again on the second run.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "after your change nobody can log in on staging, undo whatever you did to the middleware",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "this is the third try and the jobs are still getting stuck. did you even test it",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "the api part is fine now thanks, but the worker you rewrote crashes on startup and the original problem is still there",
+"category": "complaint",
+"mixed": true
+}
+]

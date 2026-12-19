@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kritvan-marketplace",
+  "description": "Claude Code plugins by Kritvan",
+  "owner": { "name": "Kritvan" },
+  "plugins": [
+    {
+      "name": "ai-router",
+      "source": "./plugins/ai-router",
+      "description": "Picks the smallest permitted Claude model and effort for each task, and shows why.",
+      "category": "productivity"
+    }
+  ]
+}

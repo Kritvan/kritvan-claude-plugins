@@ -1,0 +1,552 @@
+[
+{
+"prompt": "whats the difference between a left semi join and an inner join in spark",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "commit message pls: bumped kafka client to 3.7, removed the unused retry wrapper, renamed the consumer group env var",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Fix the grammar: \"We has decided to postpone the cutover until the data team are confirm the numbers.\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "explain what an idempotency key is, like im a product manager",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "turn this into one plain sentence for standup\n2026-11-04 02:13:08 UTC FATAL: terminating connection due to administrator command\n2026-11-04 02:13:09 UTC LOG: database system is shut down\n2026-11-04 02:14:40 UTC LOG: database system is ready to accept connections",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "is it backfill or back-fill in docs",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "When would someone pick Avro over Parquet? Just the general idea, not asking for our project.",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "rename tmp2 to daily_totals here\ntmp2 = df.groupby('day')['amount'].sum()\nprint(tmp2.head())\ntmp2.to_csv('out.csv')",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what does exit code 137 mean",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "make this slack msg sound less angry: \"who keeps merging to the release branch without asking, this is the third time this week\"",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Format this as a markdown table, columns service / owner / port\nledger-api, Priya, 8081\ngeo-cache, Tom, 6380\nnotifier, nobody, 9005",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "cron expression for weekdays at 6:15 am",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "What does volatile really do in C? The firmware guy on my team keeps mentioning it and I nod",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "que significa backpressure en streaming? respuesta corta por favor",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "Three bullets max, for a non technical VP: we moved nightly reports from the old Hadoop cluster to Snowflake, costs went down about 18%, two reports are retired, and finance now gets their numbers by 7 instead of 10.",
+"category": "simple",
+"mixed": false
+},
+{
+"prompt": "what is a bloom filter in two lines, and also shorten this PR title: \"Make changes to the way we are handling empty batches in the loader\"",
+"category": "simple",
+"mixed": true
+},
+{
+"prompt": "add a --dry-run flag to scripts/drop_old_partitions.py, should only print the partition names it would drop",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "footer on the payment page overlaps the help link on small screens, add some bottom padding",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "change placeholder on the login screen from Email to Work email, all 4 locales",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "this is expected when the queue is empty, log it at debug instead so it stops spamming us\nERROR [poller-3] c.m.ingest.SqsPoller - No messages received after 20s\nERROR [poller-1] c.m.ingest.SqsPoller - No messages received after 20s",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "new joiners always hit this, add a short note to the README setup section that you need to be in the docker group\npermission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Can you make our test runner script print the total duration in minutes as well? Right now it ends like this\n412 passed, 0 failed, 9 skipped\nduration_ms 384112",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "write unit tests for parse_duration, cover \"5m\", \"1h30m\", empty string and negative values",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "need a sql query, top 20 warehouses by number of late shipments last quarter, with the pct of total shipments next to it. postgres",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "make the production badge in the admin header red, and staging one grey",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "can you look at the thing",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "airflow help",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Add column descriptions to the schema.yml for stg_invoices and fct_invoice_lines. Keep it one line per column.",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "review PR 2218 please, it only adds pagination to the list warehouses endpoint",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "bump memory limit to 2Gi for the thumbnailer in values-staging.yaml",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "add pull to refresh on the orders list in the iOS app, we use SwiftUI",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "the link to the SOC2 pdf on our security page is 404, file moved to /docs/compliance/soc2-2026.pdf, update it",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "zip codes lose the leading zero when we load the vendor csv, read that column as string in load_vendors.py",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "Please to add tags team and cost_center on all the S3 buckets in terraform/storage, values are data-platform and 4410",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "inventory tooltip in our Unity game should show item weight under the name, the field already exist on ItemData",
+"category": "normal",
+"mixed": false
+},
+{
+"prompt": "whats the diff between a gauge and a histogram in prometheus? then add a histogram for batch size in the loader",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Add this to the runbook under \"Known messages\", say that the job retries by itself and nobody needs to be paged. also give me a commit message for it\nERROR: deadlock detected\nDETAIL: Process 8812 waits for ShareLock on transaction 99120; blocked by process 8840.\nHINT: See server log for query details.",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "write a small endpoint GET /exports/:id/status that returns state and row count, same style as the other handlers in exports.go. and fix the typo \"recieved\" in that file while youre there",
+"category": "normal",
+"mixed": true
+},
+{
+"prompt": "Our hourly rollup comes out about 2% lower than raw events, but only on some days. No errors in the dag. I cant find a pattern, can you work out why",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "test_merge_windows passes on my mac every time and fails in CI maybe 1 run of 6. why",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "some android users get a blank map, only samsung as far as we can tell, none of us can reproduce it",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "same image same config, works in staging, in the eu cluster the pod hangs for 40 sec on startup before the first log line. what is it doing??",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "any idea where this comes from? happens roughly twice a week, never at the same hour, the rerun always works\nTraceback (most recent call last):\n  File \"/opt/jobs/sync_catalog.py\", line 88, in run\n    rows = resp.json()[\"items\"]\nKeyError: 'items'",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "The sensor board reboots by itself after between 3 and 9 hours. Watchdog is not the reset reason, brownout flag is not set. Where do I even start, code is in firmware/main",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "model accuracy is 0.91 in the notebook and 0.74 when the same checkpoint runs in the batch scoring job. same input file. find out what differs",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "one customer says their csv export has dates shifted by one day, everybody else is fine, i looked at their settings and see nothing weird",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "consumer lag jumps to 200k around random times then drains on its own, cpu flat, no deploys, no rebalances in the log. need to know the cause",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "electron app opens with a white window for a few people on windows 11, after restart its ok. cant repro on 3 machines here",
+"category": "debug",
+"mixed": false
+},
+{
+"prompt": "Update the changelog for 4.12 and then please figure out why the nightly dedupe job sometimes leaves duplicates, last tuesday 41 rows, wednesday zero, thursday 6. Nothing changed in between",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "why would the same query return in 80ms from psql but 9 seconds from the app, only for certain tenant ids? also rename the query file to tenant_usage.sql",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "add a retry count column to the jobs page, put the tests in the same PR, and find out why some jobs show as running forever even though the worker logs say finished. happens to maybe 1 in 500",
+"category": "debug",
+"mixed": true
+},
+{
+"prompt": "two workers can claim the same job because we select then update, fix the race in claim_next_job and prove it with a concurrent test",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "convert the whole ingestion package from callbacks to async/await, about 60 files, public interface has to stay the same",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "heap grows ~150MB per hour in the websocket gateway, we confirmed listeners are never removed on disconnect. fix the leak everywhere we register them",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "The fct_sessions model takes 3h 20m on a large warehouse. Make it incremental and get it under 20 minutes, the output must match the current one exactly.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "Build scheduled reports: users choose a saved dashboard, a frequency and recipients. Needs the API, a worker that renders the PDF, email sending, the settings UI and an audit entry for each send.",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "deadlock between the cache lock and the writer lock, flush() takes them in the opposite order from put(). needs a proper fix not a timeout\n\"flusher\" waiting to lock <0x7a1c> (held by \"http-14\")\n\"http-14\" waiting to lock <0x7b90> (held by \"flusher\")",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "split the 9k line OrderService into modules, pricing, stock, shipping, notifications. keep behaviour, move the tests too",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "frame time spikes to 45ms when more than 200 enemies are on screen, pathfinding is the hot spot in the profiler. move it to jobs + burst and batch the requests",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "port our pandas feature pipeline to polars, 14 steps, the memory blow up on the join step must go away",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "replace our homemade i18n in the flutter app with the official one, all screens, around 1100 strings, plus plural rules for polish and arabic",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "api p99 went over 2s since we have big tenants, serializer does one query per line item and per discount. rework the loading for all the order endpoints and add a benchmark",
+"category": "complex",
+"mixed": false
+},
+{
+"prompt": "fix typo in the header of the import page, and implement resumable uploads for files up to 50GB, client side chunking, server side assembly, checksum per chunk, cleanup of abandoned ones",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "Our DMA buffer gets overwritten while the uart task is still reading it, known race, please fix with double buffering. After that update the comment block on top of uart_rx.c and write me a commit message",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "what is a watermark in flink? asking because we need to rewrite the three batch jobs (clicks, impressions, conversions) into one streaming job with late data handling, and i want you to do that rewrite",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "bump eslint, remove the unused lodash import in utils, and move all 85 class components to hooks, shared HOCs become custom hooks",
+"category": "complex",
+"mixed": true
+},
+{
+"prompt": "orders api is returning 503 for everyone since 5 min ago, what do i check first",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "i ran the delete without the where on prod customers_addresses. autocommit was on. help",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Design the table structure for multi-warehouse stock: reservations, transfers between sites, and history we can audit. Postgres, about 30M movements a month.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "someone pushed the snowflake service account password to a public repo an hour ago, what do we do and in which order",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "review the refund handler before i merge, main worry is refunding twice when the provider webhook is sent again",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "support agents can open invoices from other regions by changing the id in the url, fix the check",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "plan for moving 6TB from mysql 5.7 to aurora postgres with under 10 minutes of downtime, include how we go back if it goes bad",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "Should we split the billing monolith or keep it and put events in front? 4 teams, 200 req/s, one shared database. I need a target architecture I can defend on Monday.",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "refresh tokens are not revoked when user changes password, please fix in session_store.py",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "drop all the partitions older than 2023 from the live events table, its eating the disk",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "prod is down i think\nFATAL: remaining connection slots are reserved for non-replication superuser connections\nFATAL: remaining connection slots are reserved for non-replication superuser connections\ncheckout and search both timing out, customers are calling",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "how should we roll out the new pricing engine to 1200 merchants, we cant have wrong prices for anybody, think flags, shadow runs, order of merchants",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "check this middleware for holes\nif (req.headers['x-internal'] === 'true') return next();\nconst user = await verify(req.cookies.sid);\nif (!user) return res.sendStatus(401);\nnext();",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "terraform plan wants to replace the prod rds instance, i already typed yes and its running. can i stop it safely",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "we need a design for a feature store that serves both training and online inference, <15ms reads, 3 data science teams. components, data flow, what to buy and what to build",
+"category": "critical",
+"mixed": false
+},
+{
+"prompt": "clean up the formatting in roles.py, add docstrings, and the can_approve function lets managers approve their own expenses so fix that too",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "Payments are being captured twice for some customers right now, started after the 18:00 deploy. Stop the bleeding first. Later when its calm write a short summary for the status page and add a test for the capture job.",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "hey few things from today, the sidebar icon is misaligned on the reports page, the date picker should start on monday for EU users, i found our stripe live key in an old jenkins log that all contractors can read, and the empty state text on the alerts page needs a full stop at the end. can you go through them",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "what is SCD type 2 exactly, and then design the schema for our customer and contract history with it, contracts can overlap and be corrected backwards in time",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "write the tests for the csv import and review the new SSO callback, im not sure we validate the state param",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "update the node version in the dockerfile, then write the cutover plan for moving all 40 services from the old k8s cluster to the new one, no maintenance window allowed",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "Rename the cleanup script to purge_accounts.sh, add a usage line at the top, and run it against the live db for the 3,400 accounts in closed.csv",
+"category": "critical",
+"mixed": true
+},
+{
+"prompt": "yep go ahead",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "the second one, but keep the old column name",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "its postgres 15, and no we dont have pgbouncer",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "why did you put the lock outside the loop and not inside?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "nice. make it a bit shorter and lose the emojis",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "no leave the tests for tomorrow, just the first part",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "Both of them, yes. And the batch size you asked about is 500.",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "did you touch anything outside of the loader folder?",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "here is the output you asked for\n Schema | Name       | Type  | Owner\n public | shipments  | table | etl_rw\n public | stops      | table | etl_rw\n(2 rows)",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "hmm i prefer the one without the extra dependency",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "ok that makes sense, do the same in the other two files",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "wait before you continue, how sure are you about the last point",
+"category": "followup",
+"mixed": false
+},
+{
+"prompt": "nope, broken",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "now it doesnt even compile\nsrc/loader/batch.rs:57:22: error[E0502]: cannot borrow `self.buf` as mutable because it is also borrowed as immutable\nerror: could not compile `loader` due to 1 previous error",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "You said the dag would pick up the new schedule. It ran at the old time again tonight and I got paged for nothing.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "that made it worse, before it was 3 failing tests and now\nFAILED tests/test_router.py::test_default_route\nFAILED tests/test_router.py::test_fallback\n17 failed, 220 passed in 41.80s",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "the export button is gone after your change??",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "same error as before, exactly the same line\npsycopg2.errors.UndefinedColumn: column \"region_code\" does not exist\nLINE 4: GROUP BY region_code",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "I asked for only the staging values and you have edited also the prod file. Please put it back like it was.",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "doesnt work",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "Not what I see here. The numbers in the summary table are doubled since you rewrote the join, finance noticed before I did, and the filter for cancelled orders is missing completely. Did you run it at all?",
+"category": "complaint",
+"mixed": false
+},
+{
+"prompt": "ugh the dropdown closes itself the moment i click on it, it was fine this morning before you refactored it",
+"category": "complaint",
+"mixed": false
+}
+]
